@@ -14,6 +14,7 @@ css += """
 .faces{display:flex;gap:12px;margin-top:34px}
 .faces img{width:76px;height:76px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 3px rgba(255,255,255,.9)}
 .sc .row{font-size:20px;line-height:26px;padding:10px 0}.sc .row b{min-width:110px}
+.card .row b{min-width:172px}
 .vs{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:26px}
 .vs div{background:#fff;border-radius:18px;padding:20px 22px}
 .vs b{display:block;font-size:30px;line-height:34px;font-weight:800;color:var(--forest);letter-spacing:-.02em}
@@ -69,10 +70,10 @@ S.append(slide(7, "Cohort 6 · Learning out loud", f'''
 <div class="card" style="background:var(--gold-soft)"><p style="font-size:23px;line-height:33px;font-weight:600;color:var(--gold-text)">“A bold attempt is half success.”</p><p class="who" style="margin-top:6px">Rithik</p></div>
 <p class="cap" style="font-size:20px">Up next for him: thermal spacing and multi-layer boards.</p>'''))
 
-S.append(slide(8, "Community · Showing up", '''
-<h1>Small things, every day.</h1>
-<div class="card"><div class="row"><b>Portfolios</b><span>Keerthana, Glory and Navin made theirs public on the Hub. Glory's is a vintage camera you click through.</span></div><div class="row"><b>English</b><span>Navin and Sujay came to English Pesalam Vaanga three days each.</span></div><div class="row"><b>Our story</b><span>GSthina wrote how Teedians grew from a Think Digital club at SRM.</span></div><div class="row"><b>Help</b><span>Naveen keeps answering Kumaran's coding doubts.</span></div></div>
-<p class="cap" style="font-size:20px">Make your portfolio public at app.teedians.in</p>'''))
+S.append(slide(8, "Community · Growing", '''
+<h1 style="font-size:60px;line-height:64px">Teedians, beyond the cohort.</h1>
+<div class="card" style="margin-top:22px"><div class="row"><b>HR Conclave</b><span>GSthina went to the HRATN Annual Conclave. He came back with a lot to try out.</span></div><div class="row"><b>New colleges</b><span>We're in talks to take our framework to 2 more colleges.</span></div><div class="row"><b>HR Force</b><span>Open to 10 students: hands-on Talent Acquisition and how organisations run. Remote, 1 hour a day.</span></div><div class="row"><b>Portfolios</b><span>Keerthana, Glory and Navin made theirs public on the Hub.</span></div></div>
+<p class="cap" style="font-size:19px;line-height:26px">Thank you, Abinandhan, Annapoorani, Gopika, Harini, Niranjan and Sruthi, for building HR Force before us.</p>'''))
 
 S.append(slide(9, "Next week", '''
 <h1 class="z">Cohort 7 starts Monday.</h1>
