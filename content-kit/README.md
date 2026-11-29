@@ -18,8 +18,24 @@ What works best: real stories with faces and names (events, weekly wraps, mentor
 | Thu, ~7 to 8 PM | Reel (automatic, with our music) | |
 | Fri, ~9 AM | Carousel: mentor notes or tips | A reel as native video, with music |
 | Sat, ~7 to 8 PM | Reel (automatic, with our music) | |
+| Sun, ~7 to 8 PM | Member transformation (reel or carousel) | Member transformation, Sun ~10 AM |
 
 Use minutes that aren't on the hour or half hour (7:12, 7:18, 8:42).
+
+## Content mix
+
+Every week has five kinds of posts, so the feed isn't all tips:
+1. Weekly wrap: what happened, with names and faces.
+2. Mentor insight or a career tip.
+3. Builds: what students made.
+4. A trend format that fits us.
+5. Member transformation (from 30 Nov 2026, asked for by GSthina): one member's journey. Where they started (Day 0, why they joined), what they did (proof of work, hosting, a build, a talk) and where they are now (graduated, hosting, a portfolio, an internship). Tell it in their words, with their face.
+
+### Member transformation rules
+- Sources: Hub graduations (timeline_entries with entry_type 'challenge_completed'), #cohort-graduates, graduation and Showcase Day calls on Fathom, portfolios, and what the member posted in the community.
+- Their Day 0 log, Before/After video or reflections leave the community only with the member's OK. Facts already public (they graduated, they hosted an event, they showed a build) are fine.
+- Until there's an OK, the post goes to Buffer as a draft (saveToDraft), with an Ops row: "Get <name>'s OK for their transformation post", with a one-line WhatsApp ask in Next step. When Aparnaa marks that row Done with "OK given", later posts about that member can be scheduled directly.
+- After it goes live: ask the member to share it to their story and to repost it on LinkedIn. Their network is the reach.
 
 ## Brand and wording rules
 
@@ -41,7 +57,7 @@ Use minutes that aren't on the hour or half hour (7:12, 7:18, 8:42).
 
 ## Reels (reels/)
 
-- 1080 x 1920, 30 fps, 15 to 30 seconds. The hook lands in the first 2 seconds. Keep text out of the top 200 px and bottom 360 px.
+- 1080 x 1920, 30 fps, 15 to 25 seconds. The hook lands in the first second: a face, a bold line or a number, never a logo intro. Reels in the week of 23 Nov averaged 3 seconds of watch time, so the first frame decides everything. Keep text out of the top 200 px and bottom 360 px.
 - Write a build script like examples/*.py: define scenes, build the page with kit.page(), then kit.run(). `python3 build.py check 2.5 6.0` draws still frames to look at first; `python3 build.py` films every scene and joins them into one mp4 with a silent audio track.
 - Instagram and LinkedIn both get the version with music: `python3 music.py <duration> <cut1,cut2,...> music.wav`, then mux it in with ffmpeg (`-map 0:v -map 1:a -c:v copy`, `loudnorm=I=-15:TP=-1.5`). Put whooshes only on the big scene changes, not on every fast cut. Save it as reel_music.mp4; keep the silent reel.mp4 too.
 - Never download or embed songs from the internet.
